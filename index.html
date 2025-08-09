@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trojan — Lifestyle</title>
+  <meta name="description" content="Trojan — born in silence, built to conquer. Premium street-lifestyle clothing.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --primary: #0F0F0F; --secondary: #F7F7F7; --accent: #C19A6B; }
+    body { background: var(--secondary); color: var(--primary); }
+    .accent { color: var(--accent); }
+    .btn-accent { background: var(--accent); color: white; }
+  </style>
+</head>
+<body class="antialiased font-sans">
+
+  <div class="w-full bg-white border-b">
+    <div class="max-w-7xl mx-auto px-6 py-3 text-center">
+      <h2 class="text-sm md:text-base font-medium accent">Born in Silence, Built to Conquer</h2>
+    </div>
+  </div>
+
+  <header class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <img src="assets/horse.png" alt="horse" class="w-8 h-8 object-contain">
+      <img src="assets/logo.png" alt="Trojan" class="w-20 h-20 object-contain">
+      <div class="hidden md:block ml-2">
+        <div class="text-sm text-gray-600">Trojan</div>
+        <div class="text-xs text-gray-500">Lifestyle & Apparel</div>
+      </div>
+    </div>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <a href="#home" class="hover:underline">Home</a>
+      <a href="#products" class="hover:underline">Products</a>
+      <a href="#lookbook" class="hover:underline">Lookbook</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+      <a href="#shop" class="btn-accent px-4 py-2 rounded-md">Shop</a>
+    </nav>
+
+    <div class="md:hidden">
+      <button id="menuBtn" class="p-2">☰</button>
+    </div>
+  </header>
+
+  <main id="home" class="max-w-7xl mx-auto px-6">
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center py-12">
+      <div class="space-y-6">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Trojan — Street-luxe made simple</h1>
+        <p class="text-gray-600">Premium casuals that carry the quiet confidence — designed to be worn anywhere.</p>
+        <div class="flex gap-4">
+          <a href="#shop" class="btn-accent px-6 py-3 rounded-md">Shop Now</a>
+          <a href="#products" class="px-4 py-3 rounded-md border">Explore</a>
+        </div>
+        <div class="grid grid-cols-3 gap-3 text-sm text-gray-600 mt-6">
+          <div><div class="font-semibold">Premium Fabric</div><div>Comfort & Durability</div></div>
+          <div><div class="font-semibold">Versatile</div><div>Gym → Street</div></div>
+          <div><div class="font-semibold">Limited Drops</div><div>Join Waitlist</div></div>
+        </div>
+      </div>
+      <div class="order-first md:order-last">
+        <div class="rounded-2xl shadow-lg overflow-hidden bg-white">
+          <img src="assets/prod-1.jpg" alt="product" class="w-full h-80 object-cover">
+          <div class="p-6">
+            <h3 class="text-lg font-semibold">TROJAN Classic Tee</h3>
+            <p class="text-sm text-gray-600 mt-2">Clean cut, premium weight.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <div class="text-xl font-bold">EGP 399</div>
+              <button class="btn-accent px-4 py-2 rounded-md">Buy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="py-8">
+      <h3 class="text-2xl font-bold mb-6">Featured</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl p-4 shadow">
+          <img src="assets/prod-1.jpg" class="w-full h-56 object-cover rounded-md" alt="prod1">
+          <h4 class="mt-3 font-semibold">Classic Tee</h4>
+          <p class="text-sm text-gray-600">Minimal, everyday essential.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="font-bold">EGP 399</div>
+            <button class="buyBtn bg-black text-white px-3 py-2 rounded">Add</button>
+          </div>
+        </article>
+        <article class="bg-white rounded-xl p-4 shadow">
+          <img src="assets/prod-2.jpg" class="w-full h-56 object-cover rounded-md" alt="prod2">
+          <h4 class="mt-3 font-semibold">Training Shorts</h4>
+          <p class="text-sm text-gray-600">Move freely, look sharp.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="font-bold">EGP 299</div>
+            <button class="buyBtn bg-black text-white px-3 py-2 rounded">Add</button>
+          </div>
+        </article>
+        <article class="bg-white rounded-xl p-4 shadow">
+          <img src="assets/prod-3.jpg" class="w-full h-56 object-cover rounded-md" alt="prod3">
+          <h4 class="mt-3 font-semibold">Light Hoodie</h4>
+          <p class="text-sm text-gray-600 mt-1">Layer-ready, urban fit.</p>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="font-bold">EGP 599</div>
+            <button class="buyBtn bg-black text-white px-3 py-2 rounded">Add</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="lookbook" class="py-12">
+      <h3 class="text-2xl font-bold mb-6">Lookbook</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="assets/look-1.jpg" class="w-full h-44 object-cover rounded-md" alt="l1">
+        <img src="assets/look-2.jpg" class="w-full h-44 object-cover rounded-md" alt="l2">
+        <img src="assets/look-3.jpg" class="w-full h-44 object-cover rounded-md" alt="l3">
+        <img src="assets/look-4.jpg" class="w-full h-44 object-cover rounded-md" alt="l4">
+      </div>
+    </section>
+
+    <section class="py-12">
+      <div class="max-w-3xl mx-auto bg-white rounded-xl p-8 shadow text-center">
+        <h3 class="text-xl font-bold">Get Early Access</h3>
+        <p class="text-gray-600 mt-2">Join our waitlist for limited drops and early releases.</p>
+        <form action="https://formspree.io/f/mwkwpgrj" method="POST" class="mt-4 flex gap-3 justify-center">
+          <input name="email" type="email" required placeholder="Your email" class="px-4 py-3 rounded-md border w-full max-w-md">
+          <button class="btn-accent px-5 py-3 rounded-md">Join</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="py-12">
+      <h3 class="text-2xl font-bold mb-6">Contact</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow">
+          <h4 class="font-semibold">Email</h4>
+          <p class="text-sm text-gray-600 mt-2">hello@trojanbrand.example</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow">
+          <h4 class="font-semibold">Phone</h4>
+          <p class="text-sm text-gray-600 mt-2">+20 1X XXX XXXX</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow">
+          <h4 class="font-semibold">Location</h4>
+          <p class="text-sm text-gray-600 mt-2">Cairo, Egypt</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 text-white py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <img src="assets/logo.png" alt="logo" class="w-12 h-12 object-contain">
+        <div>
+          <div class="font-bold">Trojan</div>
+          <div class="text-xs text-gray-400">Lifestyle & Apparel</div>
+        </div>
+      </div>
+      <div class="text-sm text-gray-400">© Trojan 2025 — All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
